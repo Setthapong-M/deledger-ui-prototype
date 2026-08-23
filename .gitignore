@@ -1,0 +1,6 @@
+*
+!.gitignore
+!.github/
+!.github/workflows/
+!.github/workflows/deploy-pages.yml
+!deledger-ui-prototype.html
